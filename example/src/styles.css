@@ -83,6 +83,22 @@ body {
 
 canvas {
   touch-action: none;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* Room Planner 触摸优化样式 */
+.room-planner-container {
+  touch-action: none !important;
+  -webkit-touch-callout: none !important;
+  -webkit-user-select: none !important;
+  user-select: none !important;
+  overscroll-behavior: none;
+}
+
+.room-planner-container canvas {
+  touch-action: none !important;
 }
 
 .container {
