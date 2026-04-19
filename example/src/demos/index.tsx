@@ -28,6 +28,7 @@ const ViewTracking = { Component: lazy(() => import('./ViewTracking')) }
 const ChangeTexture = { Component: lazy(() => import('./ChangeTexture')) }
 const WebGPU = { Component: lazy(() => import('./WebGPU')) }
 const FlushSync = { Component: lazy(() => import('./FlushSync')) }
+const RoomPlanner = { Component: lazy(() => import('./RoomPlanner')) }
 
 export {
   Activity,
@@ -58,4 +59,5 @@ export {
   ChangeTexture,
   WebGPU,
   FlushSync,
+  RoomPlanner,
 }
